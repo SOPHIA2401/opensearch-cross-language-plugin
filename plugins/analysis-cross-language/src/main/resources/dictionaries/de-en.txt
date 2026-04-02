@@ -1,0 +1,44 @@
+# German → English dictionary
+# Format: german=english  (one entry per line)
+
+# Animals
+hund=dog
+katze=cat
+pferd=horse
+vogel=bird
+fisch=fish
+maus=mouse
+
+# Nature
+baum=tree
+blume=flower
+wald=forest
+berg=mountain
+wasser=water
+feuer=fire
+erde=earth
+luft=air
+
+# People
+mann=man
+frau=woman
+kind=child
+arzt=doctor
+lehrer=teacher
+
+# Actions (base forms — after stemming)
+laufen=run
+essen=eat
+trinken=drink
+schlafen=sleep
+fahren=drive
+
+# Common words
+haus=house
+auto=car
+buch=book
+stadt=city
+land=country
+schule=school
+arbeit=work
+zeit=time
