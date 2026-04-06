@@ -1,44 +1,70 @@
-# German → English dictionary
-# Format: german=english  (one entry per line)
+# German=English bilingual dictionary
+# Format: german_token=english_translation
 
-# Animals
-hund=dog
-katze=cat
-pferd=horse
-vogel=bird
-fisch=fish
-maus=mouse
+# Movie genres
+aktion=action
+aktionsfilm=action
+aktionsfilm=movie
+actionfilm=action
+actionfilm=movie
+actionfilm=action
+actionfilm=movie
+thriller=thriller
+krimi=crime
+horrorfilm=horror
+komödie=comedy
+komodie=comedy
+abenteuer=adventure
+drama=drama
 
-# Nature
-baum=tree
-blume=flower
-wald=forest
-berg=mountain
-wasser=water
-feuer=fire
-erde=earth
-luft=air
+# Action movie vocabulary
+explosion=explosion
+explosionen=explosion
+held=hero
+helden=hero
+bösewicht=villain
+bosewicht=villain
+kampf=fight
+kämpfen=fight
+kampfen=fight
+verfolgung=chase
+verfolgungsjagd=chase
+schießerei=shootout
+schiesserei=shootout
+waffe=weapon
+waffen=weapon
+polizei=police
+detektiv=detective
+spion=spy
+agent=agent
+mörder=killer
+morder=killer
+assassine=assassin
+terrorist=terrorist
 
-# People
+# Common verbs (normalized after GermanNormalizationFilter)
+laufen=run
+lauft=run
+rennen=chase
+schlagen=fight
+retten=rescue
+rettet=rescue
+jagen=hunt
+jagt=hunt
+fliehen=escape
+flieht=escape
+kämpft=fight
+kampft=fight
+
+# Common words
 mann=man
 frau=woman
 kind=child
-arzt=doctor
-lehrer=teacher
-
-# Actions (base forms — after stemming)
-laufen=run
-essen=eat
-trinken=drink
-schlafen=sleep
-fahren=drive
-
-# Common words
+hund=dog
+wald=forest
 haus=house
-auto=car
-buch=book
 stadt=city
-land=country
-schule=school
-arbeit=work
-zeit=time
+auto=car
+lauft=run
+spielt=play
+wasser=water
